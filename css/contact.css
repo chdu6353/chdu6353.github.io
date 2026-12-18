@@ -208,6 +208,7 @@
     font-size: 0.9rem;
     font-weight: 700;
 }
+
 /* MOBILE CONTACT PAGE */
 
 @media (max-width: 650px) {
@@ -241,15 +242,5 @@
 
     .contact-submit {
         align-self: stretch;
-    }
-
-    .main-nav {
-        gap: 8px;
-        padding: 12px;
-    }
-
-    .main-nav .button {
-        padding: 10px 14px;
-        font-size: 0.9rem;
     }
 }
