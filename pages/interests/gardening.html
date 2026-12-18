@@ -22,45 +22,43 @@
 
         <a href="../../index.html" class="button">Home</a>
 
-        <a href="../artist.html" class="button nav-art">Art</a>
+        <div class="nav-dropdown">
+            <button class="button nav-art nav-dropdown-toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="art-menu">
+                Art <span aria-hidden="true">⌄</span>
+            </button>
 
-        <a href="../shop.html" class="button">Shop</a>
-
-        <a href="../writing.html" class="button">Writing</a>
-
-        <a href="../courses.html" class="button">Courses</a>
+            <div class="nav-dropdown-menu" id="art-menu">
+                <a href="../artist.html">Art Gallery</a>
+                <a href="../shop.html">Shop</a>
+                <a href="../writing.html">Writing</a>
+            </div>
+        </div>
 
         <a href="../experience.html" class="button">Experience</a>
 
-        <!-- ABOUT DROPDOWN -->
         <div class="nav-dropdown">
-
-            <button
-                class="button nav-dropdown-toggle"
-                type="button"
-                aria-expanded="false"
-                aria-controls="about-menu"
-            >
+            <button class="button nav-dropdown-toggle"
+                    type="button"
+                    aria-expanded="false"
+                    aria-controls="interests-menu">
                 Life &amp; Interests <span aria-hidden="true">⌄</span>
             </button>
 
-            <div class="nav-dropdown-menu" id="about-menu">
-
+            <div class="nav-dropdown-menu" id="interests-menu">
                 <a href="hobbies.html">Hobbies</a>
-
                 <a href="food.html">Food</a>
-
-                <a href="gardening.html" aria-current="page">Gardening</a>
-
+                <a href="gardening.html">Gardening</a>
                 <a href="sports.html">Sports</a>
-
             </div>
-
         </div>
 
         <a href="../contact.html" class="button">Contact</a>
 
     </nav>
+
 
     <div class="interest-container">
 
