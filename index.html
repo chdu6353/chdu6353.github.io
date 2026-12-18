@@ -18,8 +18,6 @@
     <link rel="stylesheet" href="css/index.css?v=2">
 </head>
 
-<script src="js/navigation.js"></script>
-
 <body class="home-page"> 
 
     <div class="container">
@@ -271,64 +269,7 @@
 
     </div>
 
-    <script>
-        const dropdowns = document.querySelectorAll(
-            ".main-nav .nav-dropdown"
-        );
-
-        function closeDropdown(dropdown) {
-            dropdown.classList.remove("is-open");
-
-            dropdown
-                .querySelector(".nav-dropdown-toggle")
-                .setAttribute("aria-expanded", "false");
-        }
-
-        dropdowns.forEach((dropdown) => {
-            const toggle = dropdown.querySelector(
-                ".nav-dropdown-toggle"
-            );
-
-            toggle.addEventListener("click", () => {
-                const wasOpen = dropdown.classList.contains("is-open");
-
-                dropdowns.forEach(closeDropdown);
-
-                if (!wasOpen) {
-                    dropdown.classList.add("is-open");
-                    toggle.setAttribute("aria-expanded", "true");
-                }
-            });
-
-            dropdown.addEventListener("focusout", (event) => {
-                if (!dropdown.contains(event.relatedTarget)) {
-                    closeDropdown(dropdown);
-                }
-            });
-        });
-
-        document.addEventListener("click", (event) => {
-            dropdowns.forEach((dropdown) => {
-                if (!dropdown.contains(event.target)) {
-                    closeDropdown(dropdown);
-                }
-            });
-        });
-
-        document.addEventListener("keydown", (event) => {
-            if (event.key === "Escape") {
-                dropdowns.forEach((dropdown) => {
-                    if (dropdown.classList.contains("is-open")) {
-                        closeDropdown(dropdown);
-
-                        dropdown
-                            .querySelector(".nav-dropdown-toggle")
-                            .focus();
-                    }
-                });
-            }
-        });
-    </script>
+    <script src="../../js/navigation.js"></script>
 
 </body>
 </html>

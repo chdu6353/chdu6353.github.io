@@ -15,8 +15,6 @@
     <link rel="stylesheet" href="../../css/interests-pages.css">
 </head>
 
-<script src="../../js/navigation.js"></script>
-
 <body class="interest-page sports-page">
 
    <!-- SHARED NAVIGATION -->
@@ -102,46 +100,7 @@
 
     </div>
 
-    <!-- NAVIGATION DROPDOWN SCRIPT -->
-    <script>
-        const dropdown = document.querySelector(".nav-dropdown");
-        const toggle = dropdown.querySelector(".nav-dropdown-toggle");
-
-        function closeDropdown() {
-            dropdown.classList.remove("is-open");
-            toggle.setAttribute("aria-expanded", "false");
-        }
-
-        toggle.addEventListener("click", () => {
-            const isOpen = dropdown.classList.toggle("is-open");
-            toggle.setAttribute("aria-expanded", String(isOpen));
-        });
-
-        document.addEventListener("click", (event) => {
-            if (!dropdown.contains(event.target)) {
-                closeDropdown();
-            }
-        });
-
-        document.addEventListener("keydown", (event) => {
-            if (event.key === "Escape") {
-                const wasOpen = dropdown.classList.contains("is-open");
-                closeDropdown();
-
-                if (wasOpen) {
-                    toggle.focus();
-                }
-            }
-        });
-
-        dropdown.addEventListener("focusout", (event) => {
-            if (!event.relatedTarget ||
-                !dropdown.contains(event.relatedTarget)) {
-                closeDropdown();
-            }
-        });
-    </script>
-
+<script src="../../js/navigation.js"></script>
 
 </body>
 </html>
