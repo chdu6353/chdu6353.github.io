@@ -213,6 +213,7 @@ video {
 ========================================== */
 
 @media (max-width: 900px) {
+
     .main-nav {
         gap: 7px;
         padding: 11px 13px;
@@ -231,6 +232,7 @@ video {
 ========================================== */
 
 @media (max-width: 768px) {
+
     body {
         padding: 12px;
     }
@@ -277,16 +279,13 @@ video {
     }
 }
 
-
-
 /* ==========================================
-   8. MOBILE NAVIGATION — COMPACT TWO ROWS
+   8. MOBILE NAVIGATION — COMPACT LAYOUT
 ========================================== */
 
 @media (max-width: 650px) {
 
-    .main-nav,
-    .contact-page .main-nav {
+    .main-nav {
         display: flex;
         flex-wrap: wrap;
         justify-content: center;
@@ -305,6 +304,7 @@ video {
     }
 
     /* Navigation items */
+
     .main-nav > .button,
     .main-nav > .nav-dropdown {
         flex: 0 0 auto;
@@ -312,8 +312,7 @@ video {
         min-width: 0;
     }
 
-    .main-nav .button,
-    .contact-page .main-nav .button {
+    .main-nav .button {
         width: auto;
         min-height: 40px;
 
@@ -326,17 +325,14 @@ video {
         white-space: nowrap;
     }
 
-    /* Force Courses to start the second row */
     .main-nav > :nth-child(5) {
         break-before: auto;
     }
 
-    /* Make first four buttons fill first row */
     .main-nav > :nth-child(-n+4) {
         flex: 1 1 calc(25% - 8px);
     }
 
-    /* Make last three buttons evenly spaced */
     .main-nav > :nth-child(n+5) {
         flex: 1 1 calc(33.333% - 8px);
     }
@@ -380,8 +376,7 @@ video {
         padding: 8px;
     }
 
-    .main-nav,
-    .contact-page .main-nav {
+    .main-nav {
         width: calc(100% - 12px);
         gap: 4px;
         padding: 8px 5px;
@@ -389,8 +384,7 @@ video {
         margin-bottom: 25px;
     }
 
-    .main-nav .button,
-    .contact-page .main-nav .button {
+    .main-nav .button {
         min-height: 38px;
         padding: 7px 5px;
         font-size: 0.76rem;
@@ -398,9 +392,9 @@ video {
     }
 }
 
-/* ========================================
-   UPDATED NAVIGATION — MOBILE LAYOUT
-======================================== */
+/* ==========================================
+   10. UPDATED NAVIGATION — MOBILE GRID
+========================================== */
 
 @media (max-width: 600px) {
 
