@@ -468,3 +468,135 @@
         margin: 20px 18px;
     }
 }
+
+/* ========================================
+   ACADEMIC COURSEWORK FEATURE
+======================================== */
+
+.coursework-feature {
+    position: relative;
+    margin: 50px 0;
+    padding: clamp(24px, 5vw, 48px);
+    background-color: #F6D94A;
+    color: #222222;
+    border: 2px solid #222222;
+    border-radius: 24px;
+    box-shadow: 6px 6px 0 #222222;
+}
+
+.coursework-eyebrow {
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.coursework-feature h2 {
+    font-family: "Cormorant Garamond", serif;
+    font-size: clamp(2.2rem, 5vw, 3.5rem);
+    line-height: 1.1;
+    margin: 0 0 18px;
+}
+
+.coursework-description {
+    max-width: 650px;
+    font-size: 1rem;
+    line-height: 1.7;
+    margin-bottom: 24px;
+}
+
+/* COURSE TAGS */
+
+.coursework-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 28px;
+}
+
+.coursework-tags span {
+    display: inline-block;
+    padding: 7px 16px;
+    border: 1.5px solid #222222;
+    border-radius: 30px;
+    font-size: 0.85rem;
+    font-weight: 600;
+}
+
+.coursework-sound {
+    background-color: #F5A6C8;
+}
+
+.coursework-image {
+    background-color: #78B9E8;
+}
+
+.coursework-object {
+    background-color: #FFF4DF;
+}
+
+.coursework-form {
+    background-color: #77C9A5;
+}
+
+/* COURSEWORK BUTTON */
+
+.coursework-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    padding: 13px 22px;
+    background-color: #222222;
+    color: #FFF4DF;
+    border: 2px solid #222222;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: 700;
+    transition:
+        background-color 0.2s ease,
+        color 0.2s ease,
+        transform 0.2s ease;
+}
+
+.coursework-button:hover {
+    background-color: #F5A6C8;
+    color: #222222;
+    transform: translateY(-3px);
+}
+
+.coursework-button:focus-visible {
+    outline: 3px solid #222222;
+    outline-offset: 5px;
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .coursework-feature {
+        margin: 35px 0;
+        padding: 24px;
+        box-shadow: 4px 4px 0 #222222;
+    }
+
+    .coursework-button {
+        width: 100%;
+        box-sizing: border-box;
+        text-align: center;
+    }
+}
+
+/* REDUCED MOTION ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .coursework-button {
+        transition: none;
+    }
+
+    .coursework-button:hover {
+        transform: none;
+    }
+}
